@@ -4,11 +4,11 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 
 | Day | Date (Central) | Lesson |
 | --- | --- | --- |
-| 1 | 2026-11-15 | [Designing for the KV cache](training/day-1/day-1.pdf) |
-| 2 | 2026-11-16 | [Hybrid search and reranking](training/day-2/day-2.pdf) |
-| 3 | 2026-11-18 | [Reliable tool calling](training/day-3/day-3.pdf) |
-| 4 | 2026-11-19 | [Evaluating grounded answers](training/day-4/day-4.pdf) |
-| 5 | 2026-11-20 | [LoRA fine-tuning](training/day-5/day-5.pdf) |
-| 6 | 2026-11-22 | [Tenant isolation in RAG](training/day-6/day-6.pdf) |
-| 7 | 2026-11-23 | [Review - Build a support assistant](training/day-7/day-7.pdf) |
-| 8 | 2026-11-30 | [Continuous batching](training/day-8/day-8.pdf) |
+| 1 | 2026-11-15 | [Designing for the KV cache](AI-concepts/day-1.pdf) |
+| 2 | 2026-11-16 | [Hybrid search and reranking](AI-concepts/day-2.pdf) |
+| 3 | 2026-11-18 | [Reliable tool calling](AI-concepts/day-3.pdf) |
+| 4 | 2026-11-19 | [Evaluating grounded answers](AI-concepts/day-4.pdf) |
+| 5 | 2026-11-20 | [LoRA fine-tuning](AI-concepts/day-5.pdf) |
+| 6 | 2026-11-22 | [Tenant isolation in RAG](AI-concepts/day-6.pdf) |
+| 7 | 2026-11-23 | [Review - Build a support assistant](AI-concepts/day-7.pdf) |
+| 8 | 2026-11-30 | [Continuous batching](AI-concepts/day-8.pdf) |
