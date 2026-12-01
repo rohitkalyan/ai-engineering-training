@@ -12,3 +12,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 6 | 2026-11-22 | [Tenant isolation in RAG](AI-concepts/day-6.pdf) |
 | 7 | 2026-11-23 | [Review - Build a support assistant](AI-concepts/day-7.pdf) |
 | 8 | 2026-11-30 | [Continuous batching](AI-concepts/day-8.pdf) |
+| 9 | 2026-12-01 | [Query rewriting for RAG](AI-concepts/day-9.pdf) |
