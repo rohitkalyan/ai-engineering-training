@@ -15,3 +15,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 9 | 2026-12-01 | [Query rewriting for RAG](AI-concepts/day-9.pdf) |
 | 10 | 2026-12-02 | [Durable agent state](AI-concepts/day-10.pdf) |
 | 11 | 2026-12-03 | [Circuit breakers](AI-concepts/day-11.pdf) |
+| 12 | 2026-12-06 | [Regression evaluation](AI-concepts/day-12.pdf) |
