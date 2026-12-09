@@ -17,3 +17,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 11 | 2026-12-03 | [Circuit breakers](AI-concepts/day-11.pdf) |
 | 12 | 2026-12-06 | [Regression evaluation](AI-concepts/day-12.pdf) |
 | 13 | 2026-12-07 | [Choosing LoRA rank](AI-concepts/day-13.pdf) |
+| 14 | 2026-12-08 | [Review - Ship a reliable assistant](AI-concepts/day-14.pdf) |
