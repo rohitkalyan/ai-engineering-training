@@ -19,3 +19,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 13 | 2026-12-07 | [Choosing LoRA rank](AI-concepts/day-13.pdf) |
 | 14 | 2026-12-08 | [Review - Ship a reliable assistant](AI-concepts/day-14.pdf) |
 | 15 | 2026-12-10 | [Model server readiness](AI-concepts/day-15.pdf) |
+| 16 | 2026-12-14 | [Structured outputs](AI-concepts/day-16.pdf) |
