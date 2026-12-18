@@ -22,3 +22,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 16 | 2026-12-14 | [Structured outputs](AI-concepts/day-16.pdf) |
 | 17 | 2026-12-15 | [Streaming and cancellation](AI-concepts/day-17.pdf) |
 | 18 | 2026-12-17 | [Tracing AI requests](AI-concepts/day-18.pdf) |
+| 19 | 2026-12-18 | [Token budgets](AI-concepts/day-19.pdf) |
