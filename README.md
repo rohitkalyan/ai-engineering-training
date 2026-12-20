@@ -24,3 +24,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 18 | 2026-12-17 | [Tracing AI requests](AI-concepts/day-18.pdf) |
 | 19 | 2026-12-18 | [Token budgets](AI-concepts/day-19.pdf) |
 | 20 | 2026-12-19 | [Serving LoRA adapters](AI-concepts/day-20.pdf) |
+| 21 | 2026-12-20 | [Review - A production request](AI-concepts/day-21.pdf) |
