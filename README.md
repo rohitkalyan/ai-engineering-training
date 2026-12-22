@@ -26,3 +26,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 20 | 2026-12-19 | [Serving LoRA adapters](AI-concepts/day-20.pdf) |
 | 21 | 2026-12-20 | [Review - A production request](AI-concepts/day-21.pdf) |
 | 22 | 2026-12-21 | [Parent-child retrieval](AI-concepts/day-22.pdf) |
+| 23 | 2026-12-22 | [Idempotent agent tools](AI-concepts/day-23.pdf) |
