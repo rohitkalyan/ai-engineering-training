@@ -28,3 +28,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 22 | 2026-12-21 | [Parent-child retrieval](AI-concepts/day-22.pdf) |
 | 23 | 2026-12-22 | [Idempotent agent tools](AI-concepts/day-23.pdf) |
 | 24 | 2026-12-23 | [Evaluating abstention](AI-concepts/day-24.pdf) |
+| 25 | 2026-12-27 | [KV cache quantization](AI-concepts/day-25.pdf) |
