@@ -29,3 +29,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 23 | 2026-12-22 | [Idempotent agent tools](AI-concepts/day-23.pdf) |
 | 24 | 2026-12-23 | [Evaluating abstention](AI-concepts/day-24.pdf) |
 | 25 | 2026-12-27 | [KV cache quantization](AI-concepts/day-25.pdf) |
+| 26 | 2026-12-29 | [Fine-tuning data leakage](AI-concepts/day-26.pdf) |
