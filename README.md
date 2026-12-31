@@ -31,3 +31,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 25 | 2026-12-27 | [KV cache quantization](AI-concepts/day-25.pdf) |
 | 26 | 2026-12-29 | [Fine-tuning data leakage](AI-concepts/day-26.pdf) |
 | 27 | 2026-12-30 | [Bounded queues](AI-concepts/day-27.pdf) |
+| 28 | 2026-12-31 | [Review - Evidence to action](AI-concepts/day-28.pdf) |
