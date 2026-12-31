@@ -30,3 +30,4 @@ Daily PDF lessons on production AI systems, with interview practice and hands-on
 | 24 | 2026-12-23 | [Evaluating abstention](AI-concepts/day-24.pdf) |
 | 25 | 2026-12-27 | [KV cache quantization](AI-concepts/day-25.pdf) |
 | 26 | 2026-12-29 | [Fine-tuning data leakage](AI-concepts/day-26.pdf) |
+| 27 | 2026-12-30 | [Bounded queues](AI-concepts/day-27.pdf) |
